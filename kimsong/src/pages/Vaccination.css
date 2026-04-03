@@ -1,0 +1,226 @@
+.vaccination-container {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* 상단 수정 / 추가 버튼 */
+.top-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.edit-btn,
+.add-btn {
+  padding: 8px 14px;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.edit-btn {
+  background: #f0f0f0;
+}
+
+.add-btn {
+  background: #4A90E2;
+  color: white;
+}
+
+.add-btn:hover {
+  background: #357ABD;
+}
+
+/* 달력 헤더 */
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.calendar-header h2 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.calendar-header button {
+  padding: 6px 12px;
+  background: #4A90E2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.calendar-header button:hover {
+  background: #357ABD;
+}
+
+/* 달력 테이블 */
+.calendar {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed; /* ⭐ 칸 고정 */
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.calendar th {
+  background: #f7f7f7;
+  padding: 10px 0;
+  font-weight: 600;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.sun {
+  color: #d9534f;
+}
+.sat {
+  color: #0275d8;
+}
+
+.calendar td {
+  height: 110px; /* ⭐ 칸 높이 고정 */
+  border: 1px solid #e6e6e6;
+  vertical-align: top;
+  padding: 6px;
+  position: relative;
+  box-sizing: border-box;
+  cursor: default;
+}
+
+.day-number {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.event-tag {
+  margin-top: 4px;
+  background: #ffe59d;
+  color: #6b4f00;
+  padding: 3px 6px;
+  font-size: 12px;
+  border-radius: 4px;
+  display: inline-block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 모달 배경 */
+.modal-bg {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 모달 박스 */
+.modal {
+  background: white;
+  width: 300px;
+  padding: 20px;
+  border-radius: 10px;
+  animation: fadeIn 0.25s ease;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.modal input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  margin: 8px 0 14px 0;
+  box-sizing: border-box;
+}
+
+.save-btn {
+  width: 100%;
+  padding: 10px;
+  background: #4CAF50;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.close-btn {
+  width: 100%;
+  padding: 10px;
+  background: #bbb;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.event-tag {
+  margin-top: 4px;
+  background: #ffe59d;
+  color: #6b4f00;
+  padding: 3px 6px;
+  font-size: 12px;
+  border-radius: 4px;
+  display: block; 
+  white-space: normal;
+  word-break: break-word;
+}
+
+.event-edit-box {
+  background: #fafafa;
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.edit-item {
+  display: flex;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.edit-item input {
+  flex: 1;
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.del-btn {
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* 닫기 버튼 빨간색 */
+.close-btn.red {
+  background: #ff4e4e !important;
+  color: white;
+}

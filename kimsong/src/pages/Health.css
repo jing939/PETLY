@@ -1,0 +1,161 @@
+/* ================================
+   예방접종 관리 (버튼 / 카드 / 모달)
+================================ */
+
+/* 전체 컨테이너 */
+.health-container {
+  max-width: 430px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 20px 22px;
+  border-radius: 18px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* 제목 */
+.health-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+/* 카드 리스트 박스 */
+.list-box {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* 등록된 일정 없음 */
+.empty {
+  text-align: center;
+  font-size: 14px;
+  color: #777;
+  padding: 20px 0;
+}
+
+/* 개별 등록 카드 */
+.vaccine-card {
+  background: #f8f8f8;
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #ddd;
+}
+
+/* 카드 내부 정보 */
+.vaccine-info h4 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.vaccine-info p {
+  margin: 2px 0;
+  font-size: 13px;
+  color: #555;
+}
+
+/* 버튼 영역 */
+.btn-area {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* 수정 버튼 */
+.edit-btn {
+  background: #ffeeaa;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+/* 삭제 버튼 */
+.delete-btn {
+  background: #ffcccc;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.add-btn:hover {
+  background: #43a047;
+}
+
+/* 모달 배경 */
+.modal-bg {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 50;
+}
+
+/* 모달 박스 */
+.modal {
+  background: white;
+  width: 88%;
+  max-width: 380px;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.modal h3 {
+  margin: 0 0 16px 0;
+  text-align: center;
+}
+
+/* 인풋 */
+.modal input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+/* 모달 버튼 영역 */
+.modal-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+/* 제출 버튼 */
+.submit-btn {
+  flex: 1;
+  margin-right: 6px;
+  background: #4caf50;
+  color: white;
+  padding: 10px 0;
+  border-radius: 10px;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.close-btn.red {
+  flex: 1;
+  margin-left: 6px;
+  background: #ff4d4d;
+  color: white;
+  padding: 10px 0;
+  border-radius: 10px;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+}

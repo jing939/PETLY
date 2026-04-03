@@ -1,0 +1,102 @@
+.App {
+  background-color: #eaf4ff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.signup-container {
+  background-color: #f2fbff;
+  padding: 40px;
+  text-align: center;
+  width: 320px;
+
+  border: 2px solid #f2fbff;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+html {
+  font-size: calc(14px + 0.4vw);
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2a4370;
+  margin-bottom: 40px;
+}
+
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.signup-form input {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background-color: #ffffff;
+  font-size: 0.9rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.signup-form input:focus {
+  outline: 2px solid #a7c8ff;
+}
+
+.signup-form button {
+  margin-top: 10px;
+  padding: 12px;
+  background-color: #5e8bff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 10px rgba(94, 139, 255, 0.3);
+}
+
+.signup-form button:hover {
+  background-color: #4a76e0;
+  transform: translateY(-2px);
+}
+
+.login-text {
+  margin-top: 20px;
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.login-text a {
+  color: #3b6eff;
+  text-decoration: none;
+}
+
+.login-text a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 1.6rem;
+  }
+  .signup-form input,
+  .signup-form button {
+    font-size: 0.8rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .title {
+    font-size: 2.4rem;
+  }
+  .signup-form input,
+  .signup-form button {
+    font-size: 1rem;
+  }
+}
